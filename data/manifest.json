@@ -1,0 +1,181 @@
+{
+  "student_demo": {
+    "description": "Fictional student examination scores, study time, attendance, and fields of study. Dataset 1 for classroom demonstrations.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 120,
+    "columns": [
+      "student_id",
+      "study_hours",
+      "attendance_pct",
+      "exam_score",
+      "major"
+    ]
+  },
+  "student_assignment": {
+    "description": "A different sample of fictional student examination scores, study time, attendance, and fields of study. Dataset 2 for group practice.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 150,
+    "columns": [
+      "student_id",
+      "study_hours",
+      "attendance_pct",
+      "exam_score",
+      "major"
+    ]
+  },
+  "purchase_demo": {
+    "description": "Fictional customer survey with subscription status and purchasing behavior. Teaching dataset 1.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 400,
+    "columns": [
+      "customer_id",
+      "newsletter",
+      "purchased",
+      "region",
+      "amount_spent"
+    ]
+  },
+  "purchase_assignment": {
+    "description": "A different fictional customer survey with subscription status and purchasing behavior. Teaching dataset 2.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 480,
+    "columns": [
+      "customer_id",
+      "newsletter",
+      "purchased",
+      "region",
+      "amount_spent"
+    ]
+  },
+  "paired_demo": {
+    "description": "Fictional before-and-after exam scores; paired by person.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 38,
+    "columns": [
+      "person_id",
+      "before_score",
+      "after_score",
+      "group"
+    ]
+  },
+  "paired_assignment": {
+    "description": "Different fictional paired scores for independent work.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 42,
+    "columns": [
+      "person_id",
+      "before_score",
+      "after_score",
+      "group"
+    ]
+  },
+  "factory_demo": {
+    "description": "Illustrative factory measurement series with a baseline then a shift.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 65,
+    "columns": [
+      "sample_number",
+      "diameter_mm",
+      "shift"
+    ]
+  },
+  "factory_assignment": {
+    "description": "Independent factory measurement series, separate from instructor data.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 75,
+    "columns": [
+      "sample_number",
+      "diameter_mm",
+      "shift"
+    ]
+  },
+  "bike_demo": {
+    "description": "Simulated bicycle demand and weather for regression, not observed city data.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 160,
+    "columns": [
+      "day",
+      "temperature_c",
+      "rain",
+      "wind_kmh",
+      "bike_trips"
+    ]
+  },
+  "bike_assignment": {
+    "description": "Separate simulated bicycle demand dataset for student regression.",
+    "source": "Generated with fixed random seed",
+    "kind": "simulated",
+    "rows": 175,
+    "columns": [
+      "day",
+      "temperature_c",
+      "rain",
+      "wind_kmh",
+      "bike_trips"
+    ]
+  },
+  "iris_real": {
+    "description": "Fisher iris measurements for three observed flower species.",
+    "source": "scikit-learn packaged Fisher Iris dataset",
+    "kind": "real",
+    "rows": 150,
+    "columns": [
+      "sepal_length_cm",
+      "sepal_width_cm",
+      "petal_length_cm",
+      "petal_width_cm",
+      "species"
+    ]
+  },
+  "wine_real": {
+    "description": "Real UCI wine chemistry measurements across three cultivars.",
+    "source": "UCI Wine Recognition dataset distributed with scikit-learn",
+    "kind": "real",
+    "rows": 178,
+    "columns": [
+      "alcohol",
+      "malic_acid",
+      "ash",
+      "alcalinity_of_ash",
+      "magnesium",
+      "total_phenols",
+      "flavanoids",
+      "nonflavanoid_phenols",
+      "proanthocyanins",
+      "color_intensity",
+      "hue",
+      "phenolic_ratio",
+      "proline",
+      "cultivar"
+    ]
+  },
+  "diabetes_real": {
+    "description": "De-identified real diabetes progression dataset, with standardized feature values.",
+    "source": "Diabetes dataset distributed with scikit-learn",
+    "kind": "real",
+    "rows": 442,
+    "columns": [
+      "age",
+      "sex",
+      "bmi",
+      "bp",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "target",
+      "disease_progression"
+    ]
+  }
+}
